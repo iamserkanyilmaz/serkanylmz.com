@@ -1,0 +1,21 @@
+---
+permalink: /feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+<channel>
+  <title>Serkan Yılmaz</title>
+  <link>https://serkanylmz.com/</link>
+  <description>Writing by Serkan Yılmaz</description>
+  {%- for post in collections.posts %}
+  <item>
+    <title>{{ post.data.title }}</title>
+    <link>https://serkanylmz.com{{ post.url }}</link>
+    <guid>https://serkanylmz.com{{ post.url }}</guid>
+    <pubDate>{{ post.date | rfcDate }}</pubDate>
+    <description>{{ post.data.summary }}</description>
+  </item>
+  {%- endfor %}
+</channel>
+</rss>

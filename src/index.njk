@@ -1,0 +1,37 @@
+---
+layout: base.njk
+permalink: /
+---
+<h1>Hi, I’m Serkan.</h1>
+
+<h2>Work History</h2>
+<ul class="timeline">
+  <li><span class="yr">2024</span><span>At <b>Merzigo</b> I built and extended nine ASP.NET Core services that a 400-person operations team uses to manage YouTube partner channels, moved around five million records out of the old CRM, and rebuilt an LLM-powered translation tool.</span></li>
+  <li><span class="yr">2022</span><span>At <b>Masomo</b> I worked on the backend and live-ops tools of <i>Head Ball 2</i>, including the Redis data behind matchmaking.</span></li>
+  <li><span class="yr">2022</span><span>At <b>Macellan</b> I built an on-premises document archive with queued OCR for scanned paperwork.</span></li>
+  <li><span class="yr">2019</span><span>At <b>Justlife</b> I built APIs and the scheduling logic that matched home-service professionals to more than ten million bookings, and later helped move it to Java microservices on AWS.</span></li>
+  <li><span class="yr">2018</span><span>At <b>Istanbul Gedik University</b> I started GEBIS, the student information system, and brought the team onto Git and Docker.</span></li>
+  <li><span class="yr">2014</span><span>At <b>Metglobal</b> I worked on reservation accounting for a travel platform handling over a million bookings a year.</span></li>
+  <li><span class="yr">2010</span><span>Before that: Rocket Internet (Namshi), limango, Teknofish and TopTel, where I built an ASP.NET defect tracker.</span></li>
+</ul>
+
+<h2>Projects</h2>
+<ul class="plist">
+  {%- for p in projects %}
+  <li><b>{{ p.name }}</b> <span>{{ p.short }}</span></li>
+  {%- endfor %}
+</ul>
+<p><a href="/projects/">More about it →</a></p>
+
+<h2>Writing</h2>
+{%- if collections.posts.length %}
+<ul class="posts">
+  {%- for post in collections.posts | limit(10) %}
+  <li><a href="{{ post.url }}">{{ post.data.title }}</a><time datetime="{{ post.date | isoDate }}">{{ post.date | date }}</time></li>
+  {%- endfor %}
+</ul>
+{%- else %}
+<p class="empty">Nothing published yet.</p>
+{%- endif %}
+
+<p class="find">You can find me on <a href="https://www.linkedin.com/in/iamserkanyilmaz/" rel="me">LinkedIn</a>, <a href="https://github.com/iamserkanyilmaz" rel="me">GitHub</a>, or by email at <a href="mailto:me@serkanylmz.com">me@serkanylmz.com</a>.</p>

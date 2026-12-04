@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: Writing
+permalink: /blog/
+---
+<h1>Writing</h1>
+<div class="entries">
+{%- for post in collections.posts %}
+  <article>
+    <h2><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+    <time datetime="{{ post.date | isoDate }}">{{ post.date | date }}{% if post.data.draft %} · draft{% endif %}</time>
+    <p>{{ post.data.summary }}</p>
+    <a class="more" href="{{ post.url }}">Read more →</a>
+  </article>
+{%- else %}
+  <p class="empty">Nothing here yet. The first posts are on their way.</p>
+{%- endfor %}
+</div>

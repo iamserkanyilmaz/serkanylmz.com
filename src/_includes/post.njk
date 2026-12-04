@@ -1,0 +1,13 @@
+---
+layout: base.njk
+---
+<article>
+  <header class="post-head">
+    <h1>{{ title }}</h1>
+    <div class="meta"><time datetime="{{ page.date | isoDate }}">{{ page.date | date }}</time>{% if draft %}<span class="draft-badge">Draft</span>{% endif %}</div>
+  </header>
+  <div class="prose">
+{{ content | safe }}
+  </div>
+  <p class="back"><a href="/blog/">← All writing</a></p>
+</article>

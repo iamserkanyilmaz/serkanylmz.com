@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Beşlik",
+    "kind": "Mobile game",
+    "short": "A daily Turkish word game for Android.",
+    "text": "Everyone gets the same word puzzle each day, with hints, streaks and daily and weekly leaderboards. All game rules live on the server, so the answer never reaches the phone until the puzzle is over.",
+    "stack": [
+      "TypeScript",
+      "Fastify",
+      "PostgreSQL",
+      "Kotlin",
+      "Jetpack Compose"
+    ]
+  }
+]

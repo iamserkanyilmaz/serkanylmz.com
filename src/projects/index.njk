@@ -1,0 +1,19 @@
+---
+layout: base.njk
+title: Projects
+permalink: /projects/
+---
+<h1>Projects</h1>
+<p class="muted">Things I build outside of work, mostly to try out an idea or a stack end to end.</p>
+<div class="projects">
+{%- for p in projects %}
+  <article>
+    <h2>{{ p.name }} <span class="kind">{{ p.kind }}</span></h2>
+    <p>{{ p.text }}</p>
+    <p class="stack">{{ p.stack | join(" · ") }}</p>
+    {%- if p.links %}
+    <p class="plinks">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }} ↗</a>{% endfor %}</p>
+    {%- endif %}
+  </article>
+{%- endfor %}
+</div>
