@@ -18,7 +18,7 @@ permalink: /
 <h2>Projects</h2>
 <ul class="plist">
   {%- for p in projects %}
-  <li><b>{{ p.name }}</b> <span>{{ p.short }}</span></li>
+  <li><b>{{ p.name }}</b> <span>{{ p.short }}</span>{% if p.play %} <a class="play-inline" href="{{ p.play }}" rel="noopener">Google Play ↗</a>{% endif %}</li>
   {%- endfor %}
 </ul>
 <p><a href="/projects/">More about it →</a></p>

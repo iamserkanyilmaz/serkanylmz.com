@@ -11,6 +11,9 @@ permalink: /projects/
     <h2>{{ p.name }} <span class="kind">{{ p.kind }}</span></h2>
     <p>{{ p.text }}</p>
     <p class="stack">{{ p.stack | join(" · ") }}</p>
+    {%- if p.play %}
+    <p>{% include "play-badge.njk" %}</p>
+    {%- endif %}
     {%- if p.links %}
     <p class="plinks">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }} ↗</a>{% endfor %}</p>
     {%- endif %}

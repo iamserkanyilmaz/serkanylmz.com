@@ -136,3 +136,16 @@ h1 + h2 { margin-top: 0; }
 .projects .stack { font: 400 14px var(--mono); color: var(--muted); }
 .plinks { display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 18px; }
 @media (max-width: 600px) { .projects .kind { display: block; margin: 4px 0 0; } }
+
+/* Google Play badge */
+.play {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 7px 16px 7px 12px; border-radius: 8px;
+  background: #111; color: #fff; border: 1px solid #3c3c3c;
+  font-family: ui-sans-serif, -apple-system, "Segoe UI", Arial, sans-serif; line-height: 1.1;
+}
+.play:hover { text-decoration: none; background: #000; }
+.play .play-ico { width: 24px; height: 24px; flex: none; }
+.play span { display: flex; flex-direction: column; font-size: 17px; font-weight: 500; letter-spacing: -0.01em; }
+.play small { font-size: 10px; font-weight: 400; letter-spacing: .04em; text-transform: uppercase; opacity: .85; }
+.play-inline { font-size: 17px; white-space: nowrap; }
